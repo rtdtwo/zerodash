@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zerodash"
+version = "0.1.0"
+description = "Open-source, privacy-first dashcam"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+zerodash = "zerodash.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
